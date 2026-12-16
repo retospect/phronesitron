@@ -20,7 +20,7 @@ classifiers = [
 
 dependencies = [
     "acatome-lambic>=0.5.4",
-    "termcolor>=3.3.0",
+    "termcolor>=3.4.0",
 ]
 
 [project.urls]
